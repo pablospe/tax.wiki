@@ -71,3 +71,9 @@ _(los números son un ejemplo)_
 #### Otros links
 
 https://www.interexchange.org/career-training-usa/hire-intern-trainee/hiring-interns-and-trainees
+http://www.nrtaxreturn.com/Form-1040nr-ez.aspx
+
+
+# ToDo
+  * Cómo se manda? e-file o por correo tradicional? Son dos cosas?
+
