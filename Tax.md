@@ -70,10 +70,32 @@ _(los números son un ejemplo)_
 
 #### Otros links
 
-https://www.interexchange.org/career-training-usa/hire-intern-trainee/hiring-interns-and-trainees
-http://www.nrtaxreturn.com/Form-1040nr-ez.aspx
+> https://www.interexchange.org/career-training-usa/hire-intern-trainee/hiring-interns-and-trainees
+> http://www.nrtaxreturn.com/Form-1040nr-ez.aspx
 
 
-# ToDo
-  * Cómo se manda? e-file o por correo tradicional? Son dos cosas?
+### Dónde se mandan?
 
+* El **Federal** va a (dir me la dio olt):
+
+    DEPARTMENT OF THE TREASURY
+
+    INTERNAL REVENUE SERVICE
+
+    AUSTIN, TX 73301-0215
+
+junto con **UNA** copia del w2:
+
+>The IRS's instructions don't specify a method, but stapling the W-2 to the return reduces the risk that it will be lost or separated from the return. Do not staple the W-2 or anything else to the upper-right hand corner of the first page, an area that is for the IRS's use on1
+
+* El **State** va a (ver https://www.ftb.ca.gov/aboutFTB/add.shtml o línea 125 del ca_540NR):
+
+     FRANCHISE TAX BOARD
+
+     PO BOX 942840
+
+     SACRAMENTO CA 94240-0001
+
+además hay que adjuntar una copia del Federal (todo el Federal) y el *DOS* del W2.
+
+**Note**: al parecer si se paga a Olt se puede manda el CA State for internet.
