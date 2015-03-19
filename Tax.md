@@ -98,4 +98,4 @@ junto con **UNA** copia del w2:
 
 además hay que adjuntar una copia del Federal (todo el Federal) y el *DOS* del W2.
 
-**Note**: al parecer si se paga a Olt se puede manda el CA State for internet.
+**Note**: al parecer si se paga a Olt se puede manda el CA State for internet (http://www.olt.com/main/oltfree/oltvalueadded.asp#State Tax Return). 
