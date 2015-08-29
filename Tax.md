@@ -4,6 +4,10 @@ La idea es recompilar la info necesaria para llenar el tax return (tanto Federal
 
 Es posible llenar el formulario 1040NR (NonResident) que permite deducir más cosas, como el vuelo de avión, el alojamiento, la comida (que por el estilo de vida alto en California se puede poner un número abultado como gasto por día).
 
+Se recomienda **guardar recibos** de todos los gastos significativos (pasajes de avión, alquiler) ya que el gobierno puede exigir comprobantes. En los últimos años a varios pasantes les llegó una carta del gobierno solicitando más información y no tenían recibos así que no pudieron justificar los gastos y tuvieron que devolver una parte de la plata que había recibido en el tax return. El saldo final sigue siendo positivo, pero lo que te piden que devuelvas puede que lo hayas gastado ya. El proceso es lento, puede llegarte la solicitud de más info 1 o 2 años después del return.
+
+Es recomendable mantener al IRS informado sobre tu domicilio, por ejemplo usar la dirección de la casa de los padres, etc, que no se mudan muy seguido. Así uno puede elegir ignorar, pero no te pasa de que te pidan plata y no te enteres hasta ir de paseo a USA...
+
 Todos los formularios tienen las instrucciones al final, si empieza con la letra 'i', por ejemplo: [i1040nr.pdf](http://www.irs.gov/pub/irs-pdf/i1040nr.pdf)
 
 
@@ -23,7 +27,6 @@ Software propuesto:
      [www.olt.com](www.olt.com)
 
 _(va a pedir que se llene toda la info que está en el W2, y desde ahí olt te guía para llenar casi todos los formularios que se necesitan)_
-
 
 ## Federal
 
