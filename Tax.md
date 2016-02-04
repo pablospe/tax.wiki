@@ -18,6 +18,8 @@ Todos los formularios tienen las instrucciones al final, si empieza con la letra
 Una forma de obtener el W2 (en caso de que no haya llegado) es a través de esta página:
    https://portal.adp.com/public/index.htm
 
+El username es sin ".com". Por ejemplo: pspeciale@irobot
+
 
 #### Software
 
