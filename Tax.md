@@ -1,3 +1,7 @@
+Lo [moví](https://docs.google.com/document/d/1Ai2O-SCkf-fRxlh92-9aLdapRnYXLnwwan4k_EwSqqA/edit?usp=sharing) a **Google Docs** asi se puede editar más fácil por otras personas.
+
+------------------------
+
 ### Intro
 
 La idea es recompilar la info necesaria para llenar el tax return (tanto Federal como Estatal) basado en experiencias anteriores. Tratando de maximizar lo que te devuelve.
